@@ -1,0 +1,1 @@
+{"anni": 10, "quota": 100, "attiva_s2": true, "s1_assets": ["MSCI EMERGING MARKETS", "GOLD", "MSCI ACWII"], "s1_pesi": {"MSCI EMERGING MARKETS": 10, "GOLD": 20, "MSCI ACWII": 70}, "s2_assets": ["MSCI ACWII"], "s2_pesi": {"MSCI ACWII": 100}}

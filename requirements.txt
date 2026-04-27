@@ -1,0 +1,12 @@
+streamlit
+pandas
+plotly
+yfinance
+numpy
+networkx
+matplotlib
+seaborn
+scipy
+openpyxl
+ipywidgets
+ipython
